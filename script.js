@@ -84,8 +84,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
-// Contact form handling - REMOVED to let Netlify handle form submission
-// The JavaScript was preventing Netlify from receiving the form data
 
 // Email validation function
 function isValidEmail(email) {
@@ -116,7 +114,7 @@ function showNotification(message, type = 'info') {
         position: fixed;
         top: 20px;
         right: 20px;
-        background: ${type === 'success' ? '#4CAF50' : type === 'error' ? '#f44336' : '#2196F3'};
+        background: ${type === 'success' ? '#10b981' : type === 'error' ? '#f44336' : '#667eea'};
         color: white;
         padding: 1rem 1.5rem;
         border-radius: 8px;

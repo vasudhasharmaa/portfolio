@@ -152,11 +152,11 @@
                         <p>CGPA</p>
                     </div>
                     <div class="stat-item">
-                        <h3>6+</h3>
+                        <h3>8+</h3>
                         <p>Projects Completed</p>
                     </div>
                     <div class="stat-item">
-                        <h3>7+</h3>
+                        <h3>8+</h3>
                         <p>Certifications</p>
                     </div>
                 </div>
@@ -183,6 +183,20 @@
                             <li>Developed production-ready inspection sampling tool using React and TypeScript</li>
                             <li>Built responsive UI components and implemented proportional logic, rounding, and form validation</li>
                             <li>Created CO emissions calculator in T-SQL, applying DEFRA standards and Haversine logic</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Amazon ML Summer School 2025 — Competitive Cohort Member</h3>
+                        <h4>Amazon</h4>
+                        <p class="timeline-date">2025</p>
+                        <p>
+                            Secured selection in the top 5% of applicants (3,000 out of 60,000+) for a prestigious ML program conducted by Amazon research scientists.
+                        </p>
+                        <ul class="experience-details">
+                            <li>Completed intensive modules in deep learning, generative AI, reinforcement learning, causal inference, and sequential modeling</li>
+                            <li>Engaged in interactive discussions and case-based learning with industry experts</li>
                         </ul>
                     </div>
                 </div>
@@ -279,6 +293,38 @@
                         </div>
                     </div>
                 </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="civic-issue.png" alt="Civic Issue Prediction System">
+                    </div>
+                    <div class="project-content">
+                        <h3>Civic Issue Prediction System</h3>
+                        <p>Engineered ML models to predict high-risk civic failures (potholes, waterlogging, sewage overflow, streetlight faults), enabling proactive maintenance and reduced service disruption. Built a scalable Flask dashboard with real-time weather signals, historical analytics, and MySQL persistence.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="vistae.png" alt="Vistae-Smart Online Assessment System">
+                    </div>
+                    <div class="project-content">
+                        <h3>Vistae-Smart Online Assessment System</h3>
+                        <p>Developed a platform that extracts content from uploaded PDFs and automatically generates quizzes based on user-selected question count. Implemented a secure proctored examination mode with webcam monitoring using HTML, CSS, JavaScript, and Python.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">PDF Processing</span>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -336,6 +382,11 @@
                     <div class="cert-item">
                         <i class="fas fa-certificate"></i>
                         <h4>Programming in Java</h4>
+                        <p>Vityarthi</p>
+                    </div>
+                    <div class="cert-item">
+                        <i class="fas fa-certificate"></i>
+                        <h4>AWS IntelliPaat</h4>
                         <p>Vityarthi</p>
                     </div>
                 </div>
@@ -441,22 +492,6 @@
                         </div>
                     </div>
                 </div>
-                <form class="contact-form" name="contact" method="POST" netlify data-netlify="true">
-                    <input type="hidden" name="form-name" value="contact" />
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                </form>
             </div>
         </div>
     </section>
@@ -480,15 +515,6 @@
             </div>
         </div>
     </footer>
-
-    <!-- Hidden form for Netlify detection -->
-    <form name="contact" method="POST" netlify data-netlify="true" style="display: none;">
-        <input type="hidden" name="form-name" value="contact" />
-        <input type="text" name="name" />
-        <input type="email" name="email" />
-        <input type="text" name="subject" />
-        <textarea name="message"></textarea>
-    </form>
 
     <script src="script.js"></script>
 </body>
